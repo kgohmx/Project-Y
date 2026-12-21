@@ -3,9 +3,9 @@
 *{box-sizing:border-box}body{margin:0;background:#f6f7f5;color:#132f39;font:15px/1.5 Arial,sans-serif}main,nav{width:min(1120px,92%);margin:auto}nav,.flex,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:78px}strong{font-size:21px;letter-spacing:-.8px}strong i{display:inline-block;background:#104f52;color:white;padding:2px 10px;border-radius:10px;margin-right:7px;font-style:normal}small,p,footer{color:#526974;font-size:13px}header{background:#103844;position:relative;overflow:hidden;color:white;border-radius:22px;padding:42px}svg{position:absolute;height:100%;right:0;bottom:0}header div{position:relative}h1{font-size:clamp(26px,4vw,48px);letter-spacing:-2px;margin:12px 0}h1 span{color:#9ee0cd;font-weight:400}label{font-size:11px;letter-spacing:2px;font-weight:bold;color:#ace6d5}h2{font-size:22px;letter-spacing:-.7px;margin:0}section{margin:30px 0 14px}article,.panel{background:white;border:1px solid #dde5e4;border-radius:16px;overflow:hidden}article{padding:19px;flex:1;min-width:210px}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}b{font-size:16px}hr{border:none;border-top:1px solid #edf1ef;margin:15px 0}em{display:block;height:6px;border-radius:6px;margin:5px 0 11px;background:#8bd4bc}em:last-of-type{background:#246779}button,select,a{display:inline-block;background:white;border:1px solid #dce4e3;border-radius:9px;color:#163744;font:inherit;padding:8px 12px;cursor:pointer;text-decoration:none}button:hover,a:hover{background:#dcf6ef}mark{font-size:12px;padding:5px 10px;border-radius:7px;background:#fff0ce;color:#854c05}.row{display:grid;grid-template-columns:1.45fr 1.2fr 1fr 1fr 1fr 1fr 40px;gap:10px;align-items:center;border-bottom:1px solid #edf1ef;padding:15px 22px}.head{background:#edf1ef;color:#546874;font-size:12px}.row:last-child{border:0}.row mark{text-align:center}.t0{background:#bbf2db;color:#09533d}.t1{background:#def3ef;color:#14615e}.t2{background:#e6effd;color:#285183}.t3{background:#eef0ef;color:#56616a}footer{padding:22px 0 50px}dialog{border:0;border-radius:18px;color:inherit;max-width:min(94%,480px);padding:26px}dialog::backdrop{background:#052e3a88}dialog a{display:block;margin-top:9px}input{accent-color:#0a7566}.row button{padding:6px}#status{font-size:13px} @media(max-width:970px){header svg{right:-145px;opacity:.5}.row{font-size:13px;padding:12px}.row b{font-size:14px}}@media(max-width:740px){header{padding:25px 18px 130px;font-size:13px}header svg{height:140px;right:-18px;opacity:1}.head{display:none}.row{grid-template-columns:1fr 1fr 1fr;padding:16px}.row button{grid-area:1/3}.row mark{grid-area:3/1/4/3}.row span:before{content:attr(data-title);display:block;color:#65777c;font-size:11px}nav{height:auto;padding:15px 0}#cards{grid-template-columns:repeat(2,1fr);gap:8px}article{min-width:0;padding:12px;font-size:13px}article .flex{gap:3px}article b{font-size:14px}select{font-size:13px}}
 </style>
 <style>
-#filters{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#filters label{color:#46606a;letter-spacing:.3px;font-size:12px;flex:1}select,input{width:100%;display:block;background:white;border:1px solid #d1dfdd;padding:12px;border-radius:9px;color:#103844;font:15px Arial;margin-top:5px}#filters button{align-self:end;height:44px}.pick{display:flex;gap:6px;flex-wrap:wrap}.pick button{font-size:13px}button[aria-pressed=true]{background:#135856;color:white;border-color:#135856}#grid{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:7px;text-align:center;border-bottom:1px solid #e4edeb}th{background:#f1f6f4;font-size:13px;color:#4c656e;padding:13px 8px}tr>:first-child{position:sticky;left:0;background:white;text-align:left;padding-left:16px;z-index:1;min-width:135px}td button{border:1px solid transparent;width:100%;min-width:88px;background:#f4f7f7;font-weight:bold;padding:12px 5px}td button:hover,td button:focus{border-color:#15665b}td button.low{background:#d5f3e7;color:#12614e}td button.best{background:#105f54;color:white}td small{display:block;font-weight:400;color:inherit;font-size:11px}#calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-top:14px}#calendar button{font-size:12px;padding:7px 0}#calendar b{display:block;font-size:12px}#calendar button.low{border-color:#239680}dialog{width:560px;max-width:96%;padding:18px}#options label{display:inline-flex;color:#173947;font:14px Arial;letter-spacing:0;align-items:center;width:50%;padding:10px 0}#options input{width:auto;margin:5px}#options{margin:16px 0}#summary{color:#12624e;font-weight:bold}h1{font-size:clamp(28px,3.6vw,46px)}#selection{margin-top:16px}#selection a{display:inline-block;font-size:13px}#selection p{margin-bottom:0}#period{margin-top:12px}nav a{font-size:13px}header p{color:#cde4df;margin:0}@media(max-width:800px){#filters label{flex:1 1 42%}nav{height:auto;padding:12px 0}tr>:first-child{min-width:112px;padding:10px;font-size:13px}header svg{opacity:.4}#options label{font-size:12px}dialog{padding:12px}td{padding:4px}}@media(max-width:740px){header svg{opacity:1}header{padding-bottom:142px}}
+#filters{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#filters label{color:#46606a;letter-spacing:.3px;font-size:12px;flex:1}select,input{width:100%;display:block;background:white;border:1px solid #d1dfdd;padding:12px;border-radius:9px;color:#103844;font:15px Arial;margin-top:5px}#filters button{align-self:end;height:44px}.pick{display:flex;gap:6px;flex-wrap:wrap}.pick button{font-size:13px}button[aria-pressed=true]{background:#135856;color:white;border-color:#135856}#grid{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:7px;text-align:center;border-bottom:1px solid #e4edeb}th{background:#f1f6f4;font-size:13px;color:#4c656e;padding:13px 8px}tr>:first-child{position:sticky;left:0;background:white;text-align:left;padding-left:16px;z-index:1;min-width:135px}td button{border:1px solid transparent;width:100%;min-width:107px;background:#f4f7f7;font-weight:bold;padding:12px 5px}td button:hover,td button:focus{border-color:#15665b}td button.low{background:#d5f3e7;color:#12614e}td button.best{background:#105f54;color:white}td small{display:block;font-weight:400;color:inherit;font-size:11px}#calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-top:14px}#calendar button{font-size:12px;padding:7px 0}#calendar b{display:block;font-size:12px}#calendar button.low{border-color:#239680}dialog{width:560px;max-width:96%;padding:18px}#options label{display:inline-flex;color:#173947;font:14px Arial;letter-spacing:0;align-items:center;width:50%;padding:10px 0}#options input{width:auto;margin:5px}#options{margin:16px 0}#summary{color:#12624e;font-weight:bold}h1{font-size:clamp(28px,3.6vw,46px)}#selection{margin-top:16px}#selection a{display:inline-block;font-size:13px}#selection p{margin-bottom:0}#period{margin-top:12px}nav a{font-size:13px}header p{color:#cde4df;margin:0}@media(max-width:800px){#filters label{flex:1 1 42%}nav{height:auto;padding:12px 0}tr>:first-child{min-width:112px;padding:10px;font-size:13px}header svg{opacity:.4}#options label{font-size:12px}dialog{padding:12px}td{padding:4px}}@media(max-width:740px){header svg{opacity:1}header{padding-bottom:142px}}
 </style>
-<nav><strong><i>✈</i> Project Y</strong><small>Flexible flights <a href="shanghai.html">Shanghai upgrade tracker ↗</a>nbsp; / <a href="shanghai.html">Shanghai upgrade tracker ↗</a>nbsp; Singapore</small></nav><main>
+<nav><strong><i>✈</i> Project Y</strong><select aria-label="Currency" id="currency" style="width:auto;margin:0"><option>SGD</option><option>MYR</option><option>USD</option></select></nav><main>
 <header><svg viewBox="0 0 510 220" aria-hidden="true">
 <defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffde9b"/><stop offset="1" stop-color="#ff8461"/></linearGradient></defs>
 <circle cx="319" cy="141" r="111" fill="url(#sun)"/>
@@ -13,14 +13,14 @@
 <g fill="#195461"><path d="M149 195l25-75h6l-15 75h21l-6-125h-6l-5 125h27l-15-75h6l23 75M177 98l3-90 3 90"/><circle cx="180" cy="128" r="22"/><circle cx="180" cy="74" r="12"/><path d="M314 190l10-133h34l8 133Z M332 64l9 18 10-18Z" fill-rule="evenodd"/><path d="M371 190q20-80 9-153l25-9q19 108 4 162Z"/></g>
 <path fill="#092b38" d="M0 193h73v-17h35v-20h30v22h69v-34h16v-40h32v70h17v-61h8V96h5V80h5v16h6v17h6v56h46v-36h21v45h56v-23h27v-41h18v55h40v51H0Z"/>
 <path stroke="#79c8ba" stroke-dasharray="4 6" fill="none" d="M0 130Q67 36 266 42"/><text x="260" y="52" fill="white" font-size="33">✈</text><path stroke="#70bdb3" d="M70 199h322m-260 7h118m65 4h126m-198 5h77" opacity=".6"/></svg>
-<div><label>EXPLORE &nbsp; / &nbsp; FROM SINGAPORE</label><h1>Where’s cheapest to fly?</h1><p>Round trip · 1 adult · SGD · Next six months</p></div></header>
-<section><mark id="mode"></mark><small id=windowText></small></section>
+<div><label>EXPLORE &nbsp; / &nbsp; FROM SINGAPORE</label><h1>Where’s cheapest to fly?</h1><p>Round trip · 1 adult · <span id=unit></span> · Next six months</p></div></header>
+<p id=fx></p><section><mark id="mode"></mark><small id=windowText></small></section>
 <div id=filters>
 <label>Destinations<button style="display:block;margin-top:5px;width:100%" id=choose>Choose cities</button></label>
 <label>Trip length<select id=lengthDays></select></label>
 <label>Cabin<select id=cabin><option value=e>Economy</option><option value=b>Business</option></select></label>
 <label>Compare<select id=metric><option value=min>Lowest fare</option><option value=avg>Average fare</option></select></label>
-<label>Budget (S$)<input id=budget type=number min=0 placeholder="Any price"></label></div>
+<label>Budget (<span id=budgetUnit></span>)<input step=.01 id=budget type=number min=0 placeholder="Any price"></label></div>
 <div id="filters2" style="display:flex;gap:12px;flex-wrap:wrap;margin:14px 0"><div>Prices<select id=source><option value=demo>Sample fares</option><option value=real>Saved quotes</option></select></div><div>Depart from<input type=date id=fromDay></div><div>Depart through<input type=date id=toDay></div><button id=add style="align-self:end">+ Save a quote</button></div><div class=pick id=period></div>
 <section><h2 id=heading>Destination prices</h2><button id=reset>Reset filters</button></section>
 <div id=summary aria-live=polite></div><p>Sorted by price. Dark green marks the lowest price overall, light green the lowest month for each city. Select a price to see daily fares.</p>
@@ -29,12 +29,43 @@
 <dialog id=picker><div class=flex><h2>Choose destinations</h2><button onclick="picker.close()">Cancel</button></div><div class=pick><button onclick="toggleAll(true)">Select all</button><button onclick="toggleAll(false)">Clear</button></div><div id=options></div><button id=apply>Apply selection</button></dialog>
 <dialog id=details><div class=flex><h2 id=titleCity></h2><button onclick="details.close()">Close</button></div><small id=caption></small><div id=calendar></div><div id=selection></div></dialog></main>
 <dialog id=quoteBox><form id=formQuote><div class=flex><h2>Save a round-trip quote</h2><button type=button onclick="quoteBox.close()">Cancel</button></div>
-<p id=conditions></p>Destination<select id=city></select>Departure<input required type=date id=depart><p id=returnText></p>Provider<select id=provider><option>Trip.com</option><option>Booking.com</option><option>Skyscanner</option><option>Google Flights</option><option>Other</option></select>Total per adult in SGD<input required type=number min=1 step=.01 id=price>Public search link (optional)<input type=url pattern="https://.+" id=urlQuote placeholder="https://…"><p>Use a public fare link without account or payment details. Stored on this device only.</p><button>Save quote</button></form></dialog>
+<p id=conditions></p>Destination<select id=city></select>Departure<input required type=date id=depart><p id=returnText></p>Provider<select id=provider><option>Trip.com</option><option>Booking.com</option><option>Skyscanner</option><option>Google Flights</option><option>Other</option></select>Total per adult in <span id=priceUnit></span><input required type=number min=1 step=.01 id=price>Public search link (optional)<input type=url pattern="https://.+" id=urlQuote placeholder="https://…"><p>Use a public fare link without account or payment details. Stored on this device only.</p><button>Save quote</button></form></dialog>
 <style>#filters2 div{font-size:13px;color:#47616a}#quoteBox input,#quoteBox select{margin-bottom:8px;padding:7px}#selection a{overflow-wrap:anywhere}#selection button{font-size:12px}#add{background:#125e56;color:white}</style>
 <script>
 const $=id=>document.getElementById(id),day=86400000,iso=t=>new Date(t).toISOString().slice(0,10),start=Date.parse(iso(Date.now()+8*3600000))+day
 let endDate=new Date(start);endDate.setUTCMonth(endDate.getUTCMonth()+6,1);endDate.setUTCDate(Math.min(new Date(start).getUTCDate(),new Date(Date.UTC(endDate.getUTCFullYear(),endDate.getUTCMonth()+1,0)).getUTCDate()))
-const end=+endDate-day,fmt=(d,o={day:'numeric',month:'short'})=>new Date(d).toLocaleDateString('en-GB',{...o,timeZone:'UTC'}),month=m=>fmt(m+'-01',{month:'short',year:'2-digit'}),money=n=>'S$'+n.toLocaleString('en-SG')
+const end=+endDate-day,fmt=(d,o={day:'numeric',month:'short'})=>new Date(d).toLocaleDateString('en-GB',{...o,timeZone:'UTC'}),month=m=>fmt(m+'-01',{month:'short',year:'2-digit'})
+const symbols={SGD:'S$',MYR:'RM',USD:'US$'}
+let currency=localStorage.getItem('projectYcurrency')||'SGD'
+if(!Object.hasOwn(symbols,currency))currency='SGD'
+let rates={SGD:1,MYR:3.2173,USD:0.76841},rateDate='2026-12-21',budgetSGD=null
+const converted=n=>Number((n*rates[currency]).toFixed(2))
+const money=n=>symbols[currency]+converted(n).toLocaleString('en-SG',{maximumFractionDigits:2})
+function updateCurrency(){
+ $('currency').value=currency
+ for(const id of ['unit','budgetUnit','priceUnit'])$(id).textContent=currency
+ $('fx').textContent=currency==='SGD'?'':'Indicative conversion · S$1 = '+symbols[currency]+rates[currency]+' · Frankfurter, '+rateDate
+ if(budgetSGD!==null)$('budget').value=converted(budgetSGD)
+ for(const q of saved)if(q.original)q.p=q.original/rates[q.currency]
+ draw()
+}
+$('budget').oninput=()=>budgetSGD=$('budget').value===''?null:+$('budget').value/rates[currency]
+$('currency').onchange=e=>{
+ currency=e.target.value
+ localStorage.setItem('projectYcurrency',currency)
+ updateCurrency()
+}
+async function refreshRates(){
+ try{
+ const r=await fetch('https://api.frankfurter.dev/v1/latest?base=SGD&symbols=MYR,USD',{signal:AbortSignal.timeout(5000)})
+ const data=await r.json()
+ if(data.base!=='SGD'||!(data.date>=rateDate)||![data.rates.MYR,data.rates.USD].every(x=>Number.isFinite(x)&&x>0))return
+ if(document.querySelector('dialog[open]'))return
+ rates={...data.rates,SGD:1}
+ rateDate=data.date
+ updateCurrency()
+ }catch{/* Keep the dated reference rates offline. */}
+}
 const cities=[['Shanghai','PVG',380],['Bangkok','BKK',148],['Tokyo','NRT',460],['Seoul','ICN',345],['Bali','DPS',176],['Taipei','TPE',284],['Hong Kong','HKG',238],['Beijing','PEK',411],['Osaka','KIX',425],['Hanoi','HAN',182],['Kuala Lumpur','KUL',112],['Sydney','SYD',502],['Guangzhou','CAN',262],['Chengdu','TFU',342],['Shenzhen','SZX',279],['Xiamen','XMN',302]]
 let chosen,active='',matrix=[],months=[],nights
 $('windowText').textContent=fmt(start)+' – '+fmt(end,{day:'numeric',month:'short',year:'numeric'})+' · Singapore time'
@@ -64,28 +95,28 @@ const cells=keys.map(m=>{
 const days=dates.filter(d=>iso(d).startsWith(m)).map(d=>real()?{d,[k]:quotes(i,d)[0]?.p}:sample(i,d)).filter(q=>q[k])
 if(!days.length)return {m,days,v:Infinity}
 const low=days.reduce((a,b)=>a[k]<=b[k]?a:b)
-return {m,days,low,v:avg?Math.round(days.reduce((s,q)=>s+q[k],0)/days.length):low[k]}
+return {m,days,low,v:avg?(days.reduce((s,q)=>s+q[k],0)/days.length):low[k]}
 })
 return {i,cells,v:Math.min(...cells.map(c=>c.v))}
-}).filter(x=>isFinite(x.v)&&x.v<=limit).sort((a,b)=>a.v-b.v)
+}).filter(x=>isFinite(x.v)&&converted(x.v)<=limit).sort((a,b)=>a.v-b.v)
 const top=matrix[0],best=top?.cells.find(c=>c.v===top.v)
 $('summary').textContent=top?cities[top.i][0]+' · '+money(top.v)+(avg?' average in '+month(best.m):' round trip · '+fmt(best.low.d)+' – '+fmt(best.low.d+nights*day)):real()?'No saved quotes match. Save a quote or adjust the filters.':'No matches. Check dates, budget and selected cities.'
-$('grid').innerHTML='<table><thead><tr><th>Destination</th>'+keys.map(m=>'<th>'+month(m)+'</th>').join('')+'</tr></thead><tbody>'+matrix.map(({i,cells,v},j)=>'<tr><td><strong style="font-size:15px">'+cities[i][0]+'</strong><small>'+cities[i][1]+'</small></td>'+cells.map(({v:p,low,days},l)=>'<td>'+(!isFinite(p)||p>limit?'—':'<button class="'+(p===top.v?'best':p===v?'low':'')+'" onclick="openDates('+j+','+l+')">'+money(p)+'<small>'+(avg?days.length+' dates':fmt(low.d))+'</small></button>')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+$('grid').innerHTML='<table><thead><tr><th>Destination</th>'+keys.map(m=>'<th>'+month(m)+'</th>').join('')+'</tr></thead><tbody>'+matrix.map(({i,cells,v},j)=>'<tr><td><strong style="font-size:15px">'+cities[i][0]+'</strong><small>'+cities[i][1]+'</small></td>'+cells.map(({v:p,low,days},l)=>'<td>'+(!isFinite(p)||converted(p)>limit?'—':'<button class="'+(p===top.v?'best':p===v?'low':'')+'" onclick="openDates('+j+','+l+')">'+money(p)+'<small>'+(avg?days.length+' dates':fmt(low.d))+'</small></button>')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
 }
 function openDates(j,l){
 const {i,cells}=matrix[j],{days,low,m}=cells[l],k=$('cabin').value
 $('titleCity').textContent=cities[i][0]+' · '+month(m)
-$('caption').textContent= (real()?'Saved ':'Sample ')+(k==='e'?'economy':'business')+' fares · Select departure day'
+$('caption').textContent= (real()?'Saved ':'Sample ')+(k==='e'?'economy':'business')+' fares · '+currency+' rounded · Select departure day'
 $('calendar').innerHTML=['Mo','Tu','We','Th','Fr','Sa','Su'].map(x=>'<small>'+x+'</small>').join('')
 days.forEach(q=>{
 let b=document.createElement('button'),d=new Date(q.d)
 b.style.gridRow=Math.floor((d.getUTCDate()-1+(new Date(m+'-01').getUTCDay()+6)%7)/7)+2;b.style.gridColumn=(d.getUTCDay()+6)%7+1
 if(q===low)b.className='low'
-b.innerHTML=d.getUTCDate()+'<b>$'+q[k]+'</b>'
+b.innerHTML=d.getUTCDate()+'<b>'+Math.round(q[k]*rates[currency])+'</b>'
 b.onclick=()=>{
 $('calendar').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))
 const a=iso(q.d),z=iso(q.d+nights*day),code=cities[i][1].toLowerCase(),s=x=>x.slice(2).replaceAll('-','')
-$('selection').innerHTML='<b>'+fmt(q.d)+' – '+fmt(q.d+nights*day)+' · '+(nights+1)+' days</b>'+(real()?'':'<p>Economy '+money(q.e)+' · Business '+money(q.b)+' · Upgrade '+money(q.b-q.e)+' · '+(q.b-q.e<500?"Exceptional":q.b-q.e<700?"Great":q.b-q.e<1000?"Good":"Standard")+'</p>')+'<p>Check actual fares and confirm dates on the provider site</p>'+Object.entries({'Google Flights':'https://www.google.com/travel/flights?curr=SGD&q='+encodeURIComponent('Singapore to '+cities[i][1]+' on '+a+' returning '+z+(k==='b'?' business class':'')),'Skyscanner':'https://www.skyscanner.com.sg/transport/flights/sin/'+code+'/'+s(a)+'/'+s(z)+'/?cabinclass='+(k==='b'?'business':'economy'),'Trip.com':'https://sg.trip.com/flights/showfarefirst?dcity=sin&acity='+code+'&ddate='+a+'&rdate='+z+'&triptype=rt&class='+(k==='b'?'c':'y')+'&quantity=1&curr=SGD','Booking.com':'https://flights.booking.com/flights/SIN.AIRPORT-'+code.toUpperCase()+'.AIRPORT/?type=ROUNDTRIP&adults=1&cabinClass='+(k==='b'?'BUSINESS':'ECONOMY')+'&depart='+a+'&return='+z+'&currency=SGD'}).map(([name,url])=>'<a target="_blank" rel="noopener" href="'+url+'">'+name+' ↗</a>').join(' ')
+$('selection').innerHTML='<b>'+fmt(q.d)+' – '+fmt(q.d+nights*day)+' · '+(nights+1)+' days</b>'+(real()?'':'<p>Economy '+money(q.e)+' · Business '+money(q.b)+' · Upgrade '+money(q.b-q.e)+' · '+(q.b-q.e<500?"Exceptional":q.b-q.e<700?"Great":q.b-q.e<1000?"Good":"Standard")+'</p>')+'<p>Check actual fares and confirm dates on the provider site</p>'+Object.entries({'Google Flights':'https://www.google.com/travel/flights?curr='+currency+'&q='+encodeURIComponent('Singapore to '+cities[i][1]+' on '+a+' returning '+z+(k==='b'?' business class':'')),'Skyscanner':'https://www.skyscanner.com.sg/transport/flights/sin/'+code+'/'+s(a)+'/'+s(z)+'/?currency='+currency+'&cabinclass='+(k==='b'?'business':'economy'),'Trip.com':'https://sg.trip.com/flights/showfarefirst?dcity=sin&acity='+code+'&ddate='+a+'&rdate='+z+'&triptype=rt&class='+(k==='b'?'c':'y')+'&quantity=1&curr='+currency,'Booking.com':'https://flights.booking.com/flights/SIN.AIRPORT-'+code.toUpperCase()+'.AIRPORT/?type=ROUNDTRIP&adults=1&cabinClass='+(k==='b'?'BUSINESS':'ECONOMY')+'&depart='+a+'&return='+z+'&currency='+currency}).map(([name,url])=>'<a target="_blank" rel="noopener" href="'+url+'">'+name+' ↗</a>').join(' ')
 const save=document.createElement('button');save.textContent='+ Save quote for this trip';save.onclick=()=>{details.close();addQuote(i,q.d)};$('selection').append(save)
 if(real())for(const item of quotes(i,q.d)){
 const line=document.createElement('div'),link=document.createElement(item.url?'a':'span')
@@ -115,10 +146,10 @@ $('depart').oninput();$('quoteBox').showModal()
 }
 $('add').onclick=()=>addQuote(chosen[0],Date.parse($('fromDay').value)||start)
 $('formQuote').onsubmit=e=>{e.preventDefault();const i=+$('city').value,d=Date.parse($('depart').value)
-saved.push({i,d,n:nights,k:$('cabin').value,p:+$('price').value,provider:$('provider').value,url:$('urlQuote').value,when:iso(Date.now()+8*3600000)});persist()
-if(!chosen.includes(i))chosen.push(i);$('source').value='real';$('quoteBox').close();active='';$('budget').value='';$('fromDay').value=iso(start);$('toDay').value=iso(end);draw()}
+saved.push({i,d,n:nights,k:$('cabin').value,currency,original:+$('price').value,p:+$('price').value/rates[currency],provider:$('provider').value,url:$('urlQuote').value,when:iso(Date.now()+8*3600000)});persist()
+if(!chosen.includes(i))chosen.push(i);$('source').value='real';$('quoteBox').close();active='';budgetSGD=null;$('budget').value='';$('fromDay').value=iso(start);$('toDay').value=iso(end);draw()}
 $('filters2').onchange=draw
 function resetAll(){for(const id of ['fromDay','toDay']){$(id).min=iso(start);$(id).max=iso(end);$(id).value=iso(id==='fromDay'?start:end)}
-chosen=cities.map((_,i)=>i);active='';$('lengthDays').value=10;$('cabin').value='e';$('metric').value='avg';$('budget').value='';draw()}
-$('reset').onclick=resetAll;if(saved.length)$('source').value='real';resetAll()
+chosen=cities.map((_,i)=>i);active='';$('lengthDays').value=10;$('cabin').value='e';$('metric').value='avg';budgetSGD=null;$('budget').value='';draw()}
+$('reset').onclick=resetAll;if(saved.length)$('source').value='real';resetAll();updateCurrency();refreshRates()
 </script></html>
